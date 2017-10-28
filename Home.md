@@ -21,7 +21,7 @@ __DROP__ _item_: Attempt to drop an _item_ from your inventory.
 __INSPECT__ _item_: Display a detailed description of the _item_. (Example: INSPECT carrot)  
 __OPEN__ _item_: Attempt to open an _item_. (Example: OPEN fridge)  
 __USE__ _item1_ __ON__ _item2_: Attempt to use the _item1_ on the _item2_. (Example: USE key ON lock)  
-__PUT__ _item1_ __IN__ _item2_: Attempt to place _item1_ within _item2_. Both items must be in your inventory for this action to succeed. (Example: PUT key in keychain)  
+__PUT__ _item1_ __IN__ _item2_: Attempt to place _item1_ within _item2_. Both items must be in your inventory for this action to succeed. (Example: PUT key IN keychain)  
 
 Do note that commands and item names are not case-sensitive, so you can freely type everything in lowercase if you want.  
 
