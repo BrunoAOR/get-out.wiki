@@ -42,6 +42,7 @@ __DROP shovel__ _you won't be needing it anymore_
 __GO south__ _towards the Empty Room_  
 __GO south__ _towards the Main Hall_  
 __TAKE flashlight__ _you need it again to see in the Storage Room_  
+__GO west__ _towards the Dining Room_ 
 __TAKE key_b__ _one of the keys needed to open the final door_  
 __GO east__ _towards the Main Hall_  
 __GO north__ _towards the Empty Room_  
