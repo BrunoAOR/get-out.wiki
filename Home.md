@@ -1,6 +1,6 @@
 # Get Out
 __Get Out__ is a console game inspired by the classic text adventure Zork.  
-Find the full project at: https://github.com/BrunoAOR/get-out
+Find the full project at: https://github.com/BrunoAOR/get-out.
 
 
 ## Playing the game
@@ -26,10 +26,10 @@ __PUT__ _item1_ __IN__ _item2_: Attempt to place _item1_ within _item2_. Both it
 Do note that commands and item names are not case-sensitive, so you can freely type everything in lowercase if you want.  
 
 ### Game map
-Find the game map within the Wiki at: https://github.com/BrunoAOR/get-out/wiki/Map
+Find the game map within the Wiki at: https://github.com/BrunoAOR/get-out/wiki/Map.
 
 ### Game guide
-For the best game experience you are recommended NOT to read the game guide since it will tell you step by step how to finish the game. 
+For the best game experience you are recommended NOT to read the game guide since it will tell you step-by-step how to finish the game. 
 But if you just want to finish it quickly, find it here: https://github.com/BrunoAOR/get-out/wiki/Game-guide.
 
 
