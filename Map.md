@@ -1,1 +1,1 @@
-![Game map](https://github.com/BrunoAOR/get-out/blob/master/Map-info.png)
+![Game map](https://github.com/BrunoAOR/get-out/blob/master/Game-map.png)
