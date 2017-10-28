@@ -70,7 +70,7 @@ __TAKE key_a__ _the final key required to open the exit lock_
 __PUT key_a IN keychain__ _now the keychain contains key_c, key_b and key_a_  
 __GO north__ _towards the Tool shed_  
 __GO west__ _towards the Garden_  
-__TAKE flashlight__ _you' need it to see the final lock in the Main Hall_  
+__TAKE flashlight__ _you need it again to see the final lock in the Main Hall_  
 __GO south__ _towards the Empty Room_  
 __GO south__ _towards the Main Hall_  
 __USE key_a ON lock__ _to open the first part of the triple lock_  
