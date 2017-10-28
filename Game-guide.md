@@ -13,8 +13,14 @@ __USE bone ON dog__ _to be able to go past the north door_
 __GO north__ _towards the Kitchen_  
 __USE trophy ON cupboard__ _to break the glass panes_  
 __DROP trophy__ _you won't be needing it anymore_  
-__TAKE flashlight__ _it will allow you to see in dark rooms_  
+__TAKE flashlight__ _it will allow you to see in dark rooms once you put batteries in it_  
 __GO south__ _towards the Dining Room_  
+__GO east__ _towards the Main Hall_  
+__GO east__ _towards the Trophy Room_  
+__TAKE batteries__ _to put in the flashlight_  
+__PUT batteries IN flashlight__ _now you can use the flashlight to see in dark rooms_  
+__GO west__ _towards the Main Hall_  
+__GO west__ _towards the Dining Room_  
 __TAKE blue_key__ _required to unlock the north door in the Main Hall from the panel in the Trophy Room_  
 __GO east__ _towards the Main Hall_  
 __GO east__ _towards the Trophy Room_  
