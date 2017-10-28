@@ -16,8 +16,8 @@ __QUIT__: Quit the game.
 __LOOK__: Look around and get a description of the room you are currently in and the items therein.  
 __INVENTORY__: Display a description of the items you are currently holding.  
 __GO__ _direction_: Attempt to exit the current room towards the _direction_ to enter another room. Valid directions are NORTH, SOUTH, EAST and WEST.  
-__TAKE__ _item_: Attempt to pick up an item and put it in your inventory.  
-__DROP__ _item_: Attempt to drop an item from your inventory.  
+__TAKE__ _item_: Attempt to pick up an _item_ and put it in your inventory.  
+__DROP__ _item_: Attempt to drop an _item_ from your inventory.  
 __INSPECT__ _item_: Display a detailed description of the _item_. (Example: INSPECT carrot)  
 __OPEN__ _item_: Attempt to open an _item_. (Example: OPEN fridge)  
 __USE__ _item1_ __ON__ _item2_: Attempt to use the _item1_ on the _item2_. (Example: USE key ON lock)  
@@ -30,17 +30,17 @@ Find the game map within the Wiki at: https://github.com/BrunoAOR/get-out/wiki/M
 
 ### Game guide
 For the best game experience you are recommended NOT to read the game guide since it will tell you step by step how to finish the game. 
-But if you just want to finish it quickly, find it here: https://github.com/BrunoAOR/get-out/wiki/Game-guide
+But if you just want to finish it quickly, find it here: https://github.com/BrunoAOR/get-out/wiki/Game-guide.
 
 
 ## Further information
 
 ### Authors
-* Bruno Ortiz Rodriguez ([BrunoAOR](https://github.com/BrunoAOR/) at https://github.com/BrunoAOR/) - Full game
+* Bruno Ortiz Rodriguez ([BrunoAOR](https://github.com/BrunoAOR) at https://github.com/BrunoAOR) - Full game
 
 ### License
 The project is licensed under the MIT License.  
-Find the license document at https://github.com/BrunoAOR/get-out/blob/master/LICENSE .
+Find the license document at https://github.com/BrunoAOR/get-out/blob/master/LICENSE.
 
 MIT License
 
