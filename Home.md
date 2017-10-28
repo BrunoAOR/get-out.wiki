@@ -13,7 +13,7 @@ The actions that you can perform in the game and their effects are the following
 
 __HELP__: Display this list of actions.  
 __QUIT__: Quit the game.  
-__LOOK__: Look around and get a description of the room you are currently in and the items therein.  
+__LOOK__: Display a description of the room you are currently in and the items therein.  
 __INVENTORY__: Display a description of the items you are currently holding.  
 __GO__ _direction_: Attempt to exit the current room towards the _direction_ to enter another room. Valid directions are NORTH, SOUTH, EAST and WEST.  
 __TAKE__ _item_: Attempt to pick up an _item_ and put it in your inventory.  
