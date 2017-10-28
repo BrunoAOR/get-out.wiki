@@ -16,8 +16,8 @@ __DROP trophy__ _you won't be needing it anymore_
 __TAKE flashlight__ _it will allow you to see in dark rooms_  
 __GO south__ _towards the Dining Room_  
 __TAKE blue_key__ _required to unlock the north door in the Main Hall from the panel in the Trophy Room_  
-__GO east__ _towards the Trophy Room_  
 __GO east__ _towards the Main Hall_  
+__GO east__ _towards the Trophy Room_  
 __OPEN panel__ _to access the blue keyhole inside_  
 __USE blue_key ON keyhole__ _to unlock the north door in the Main Hall_  
 __DROP blue_key__ _you won't be needing it anymore_  
