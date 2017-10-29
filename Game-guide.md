@@ -49,8 +49,8 @@ __TAKE key_b__ _one of the keys required for the final lock_
 __GO east__ _towards the Main Hall_  
 __GO east__ _towards the Trophy Room_  
 __GO north__ _towards the Office_  
-__GO north__ _towards the Tool Shed_  
 __DROP key_b__ _you need the inventory space_  
+__GO north__ _towards the Tool Shed_  
 __TAKE shovel__ _it will allow you to knock out the man in the garden_  
 __GO west__ _towards the Garden_  
 __USE shovel ON man__ _to knock the man out and be able to go past the west door_  
@@ -60,12 +60,10 @@ __OPEN cabinet__  _to access the KEYCHAIN inside_
 __TAKE keychain__ _allows you to keep many keys inside and already contains the key_c required for the final lock_  
 __GO east__ _towards the Garden_  
 __GO east__ _towards the Tool shed_  
+__GO south__ _towards the Office_  
 __DROP flashlight__ _you need the inventory space_  
 __TAKE key_b__ _you will put it in the keychain_  
 __PUT key_b IN keychain__ _now the keychain contains key_c and key_b_  
-__TAKE flashlight__ _just to move it closer to the Main Hall_  
-__GO south__ _towards the Office_  
-__DROP flashlight__ _you need the inventory space_  
 __TAKE key_a__ _you will put it in the keychain_  
 __PUT key_a IN keychain__ _now the keychain contains key_c, key_b and key_a_  
 __TAKE flashlight__ _you need it again to see in the Main Hall_  
