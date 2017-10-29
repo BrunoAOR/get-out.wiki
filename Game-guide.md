@@ -5,8 +5,8 @@ In this guide, you will be shown the commands you need to type in __bold__ follo
 
 __GO east__ _towards the Trophy Room_  
 __TAKE trophy__ _required to break the cupboard's glass panes in the Kitchen_  
-__OPEN bag__ _to access the BONE inside_  
-__TAKE BONE__ _required to entertain the dog in the Dining Room_  
+__OPEN bag__ _to access the bone inside_  
+__TAKE bone__ _required to entertain the dog in the Dining Room_  
 __GO west__ _towards the Main Hall_  
 __GO west__ _towards the Dining Room_  
 __USE bone ON dog__ _to be able to go past the north door_  
@@ -35,7 +35,7 @@ __GO west__ _towards the Main Hall_
 __GO north__ _towards the Empty Room_  
 __GO north__ _towards the Garden_  
 __USE flour ON man__ _to blind the man_  
-__GO east__ _towards the Tool shed_  
+__GO east__ _towards the Tool Shed_  
 __TAKE screwdriver__ _to break open the drawer in the Office_  
 __GO south__ _towards the Office_  
 __USE screwdriver ON drawer__ _to force the drawer open and access the key_a inside_  
@@ -56,7 +56,7 @@ __GO west__ _towards the Garden_
 __USE shovel ON man__ _to knock the man out and be able to go past the west door_  
 __DROP shovel__ _you won't be needing it anymore_  
 __GO west__ _towards the Storage Room_  
-__OPEN cabinet__  _to access the KEYCHAIN inside_  
+__OPEN cabinet__  _to access the keychain inside_  
 __TAKE keychain__ _allows you to keep many keys inside and already contains the key_c required for the final lock_  
 __GO east__ _towards the Garden_  
 __GO east__ _towards the Tool shed_  
