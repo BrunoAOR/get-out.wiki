@@ -18,7 +18,7 @@ __TAKE flour__ _it will allow you to blind the man in the garden_
 __GO south__ _towards the Dining Room_  
 __GO east__ _towards the Main Hall_  
 __GO east__ _towards the Trophy Room_  
-__DROP flour__ _you'll come back for it later_
+__DROP flour__ _you'll come back for it later_  
 __TAKE batteries__ _to put in the flashlight_  
 __PUT batteries IN flashlight__ _now you can use the flashlight to see in dark rooms_  
 __GO west__ _towards the Main Hall_  
